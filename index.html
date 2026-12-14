@@ -374,6 +374,30 @@
             display: block;
         }
 
+        /* Preprints & Publications: one single white box */
+        #preprints {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 0 25px 5px 25px;
+        }
+
+        #preprints > h2 {
+            background: transparent;
+            padding-left: 0;
+            padding-right: 0;
+            border-radius: 0;
+        }
+
+        #preprints .pub-item {
+            padding: 20px 0;
+            border-top: 1px solid rgba(224, 224, 224, 0.9);
+        }
+
+        #preprints .pub-item:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
         .pub-details {
             flex-grow: 1;
         }
@@ -603,7 +627,7 @@
             <section id="preprints">
                 <h2>Preprints and Publications</h2>
                 
-                <div class="card pub-item">
+                <div class="pub-item">
                     <div class="pub-icons">
                         <a href="https://arxiv.org/pdf/2612.13222" target="_blank" class="pub-icon arxiv" title="View arXiv Preprint">
                             <i class="ai ai-arxiv"></i>
@@ -614,7 +638,7 @@
                         <p class="pub-authors">Mahato, A., Naik, T.K. & Patro, A.R.</p>
                     </div>
                 </div>
-                <div class="card pub-item">
+                <div class="pub-item">
                     <div class="pub-icons">
                         <a href="https://arxiv.org/abs/2605.22065" target="_blank" class="pub-icon arxiv" title="View arXiv Preprint">
                             <i class="ai ai-arxiv"></i>
